@@ -6,10 +6,10 @@
 flowchart LR
 
 A@{ shape: circle, label: "Mulai"}
-B@{ shape: rect, label: "let stars = '''' "}
-C@{ shape: rect, label: "let i = 5"}
+B@{ shape: rect, label: "stars = '''' "}
+C@{ shape: rect, label: "i = 5"}
 D@{ shape: diam, label: "i > 0?"}
-TD@{ shape: rect, label: "let spaces = '''' "}
+TD@{ shape: rect, label: "spaces = '''' "}
 E@{ shape: rect, label: "let j = 1"}
 F@{ shape: diam, label: "j < i? "}
 TF@{ shape: rect, label: "space + '' '' "}
@@ -42,10 +42,10 @@ D--FALSE-->FD
 flowchart LR
 
 A@{ shape: circle, label: "Mulai"}
-B@{ shape: rect, label: "let i = 5"}
+B@{ shape: rect, label: " i = 5"}
 C@{ shape: diam, label: "i > 0?"}
-TC@{ shape: rect, label: "let stars2 = '''' "}
-D@{ shape: rect, label: "let j = 5"}
+TC@{ shape: rect, label: "stars2 = '''' "}
+D@{ shape: rect, label: "j = 5"}
 E@{ shape: diam, label: "j > 0? "}
 TE@{ shape: diam, label: "i === 5 || i === 1 || j === 5 || j === 1 "}
 TTE@{ shape: rect, label: "stars2 = stars2 + ''* ''"}
@@ -63,12 +63,12 @@ D-->E
 E-- TRUE -->TE
 TE-- TRUE -->TTE
 TTE-->I
-I-->E
+I-->D
 TE--FALSE-->FTE
 FTE-->I
 E--FALSE-->F
 F-->G
-G-->C
+G-->B
 C--FALSE-->FC
 ```
 
@@ -79,10 +79,10 @@ C--FALSE-->FC
 flowchart LR
 
 A@{ shape: circle, label: "Mulai"}
-B@{ shape: rect, label: "let i = 5"}
+B@{ shape: rect, label: "i = 5"}
 C@{ shape: diam, label: "i > 0?"}
-TC@{ shape: rect, label: "let stars3 = '''' "}
-D@{ shape: rect, label: "let j = 5"}
+TC@{ shape: rect, label: " stars3 = '''' "}
+D@{ shape: rect, label: " j = 5"}
 E@{ shape: diam, label: "j > 0? "}
 TE@{ shape: diam, label: "i === 5 || i === 1 || j === 5 || j === 1 || i === j || i + j === 6"}
 TTE@{ shape: rect, label: "stars3 = stars3 + ''* ''"}
@@ -100,12 +100,12 @@ D-->E
 E-- TRUE -->TE
 TE-- TRUE -->TTE
 TTE-->I
-I-->E
+I-->D
 TE--FALSE-->FTE
 FTE-->I
 E--FALSE-->F
 F-->G
-G-->C
+G-->B
 C--FALSE-->FC
 ```
 ### FLOWCHART SEGITIGA SIKU-SIKU TERBALIK
@@ -115,13 +115,13 @@ C--FALSE-->FC
 flowchart LR
 
 A@{ shape: circle, label: "Mulai"}
-B@{ shape: rect, label: "let i = 5"}
+B@{ shape: rect, label: "i = 5"}
 C@{ shape: diam, label: "i > 0?"}
-TC@{ shape: rect, label: "let stars4 = '''' "}
-D@{ shape: rect, label: " let j = 0"}
+TC@{ shape: rect, label: "stars4 = '''' "}
+D@{ shape: rect, label: " j = 0"}
 E@{ shape: diam, label: "j < i? "}
 TE@{ shape: rect, label: "stars4 = stars4 + ''* '' "}
-F@{ shape: rect, label: "console.log(stars4)"}
+F@{ shape: lean-l, label: "stars4"}
 G@{ shape: rect, label: "i--"}
 I@{ shape: rect, label: "j++"}
 FC@{ shape: dbl-circ, label: "Selesai"}
@@ -133,9 +133,9 @@ TC-->D
 D-->E
 E-- TRUE -->TE
 TE-->I
-I-->E
+I-->D
 E--FALSE-->F
 F-->G
-G-->C
+G-->B
 C--FALSE-->FC
 ```
