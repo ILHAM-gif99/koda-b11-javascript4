@@ -7,10 +7,10 @@ flowchart LR
 
 A@{ shape: circle, label: "Mulai"}
 B@{ shape: rect, label: "let stars = '''' "}
-C@{ shape: rect, label: "for let i = 5"}
+C@{ shape: rect, label: "let i = 5"}
 D@{ shape: diam, label: "i > 0?"}
 TD@{ shape: rect, label: "let spaces = '''' "}
-E@{ shape: rect, label: "for let j = 1"}
+E@{ shape: rect, label: "let j = 1"}
 F@{ shape: diam, label: "j < i? "}
 TF@{ shape: rect, label: "space + '' '' "}
 G@{ shape: rect, label: "j++"}
@@ -42,10 +42,10 @@ D--FALSE-->FD
 flowchart LR
 
 A@{ shape: circle, label: "Mulai"}
-B@{ shape: rect, label: "for let i = 5"}
+B@{ shape: rect, label: "let i = 5"}
 C@{ shape: diam, label: "i > 0?"}
 TC@{ shape: rect, label: "let stars2 = '''' "}
-D@{ shape: rect, label: "for let j = 5"}
+D@{ shape: rect, label: "let j = 5"}
 E@{ shape: diam, label: "j > 0? "}
 TE@{ shape: diam, label: "i === 5 || i === 1 || j === 5 || j === 1 "}
 TTE@{ shape: rect, label: "stars2 = stars2 + ''* ''"}
@@ -79,10 +79,10 @@ C--FALSE-->FC
 flowchart LR
 
 A@{ shape: circle, label: "Mulai"}
-B@{ shape: rect, label: "for let i = 5"}
+B@{ shape: rect, label: "let i = 5"}
 C@{ shape: diam, label: "i > 0?"}
 TC@{ shape: rect, label: "let stars3 = '''' "}
-D@{ shape: rect, label: "for let j = 5"}
+D@{ shape: rect, label: "let j = 5"}
 E@{ shape: diam, label: "j > 0? "}
 TE@{ shape: diam, label: "i === 5 || i === 1 || j === 5 || j === 1 || i === j || i + j === 6"}
 TTE@{ shape: rect, label: "stars3 = stars3 + ''* ''"}
