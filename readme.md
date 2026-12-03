@@ -15,7 +15,7 @@ F@{ shape: diam, label: "j < i? "}
 TF@{ shape: rect, label: "space + '' '' "}
 G@{ shape: rect, label: "j++"}
 FF@{ shape: rect, label: "stars = stars + ''* '' "}
-H@{ shape: rect, label: "console.log(spaces + stars)"}
+H@{ shape: lean-l, label: "spaces + stars"}
 I@{ shape: rect, label: "i--"}
 FD@{ shape: dbl-circ, label: "Selesai"}
 
@@ -49,8 +49,8 @@ D@{ shape: rect, label: "let j = 5"}
 E@{ shape: diam, label: "j > 0? "}
 TE@{ shape: diam, label: "i === 5 || i === 1 || j === 5 || j === 1 "}
 TTE@{ shape: rect, label: "stars2 = stars2 + ''* ''"}
-FTE@{ shape: rect, label: "stars2 = stars2 + '' ''"}
-F@{ shape: rect, label: "console.log(stars2)"}
+FTE@{ shape: rect, label: "stars2 = stars2 + ''  ''"}
+F@{ shape: lean-l, label: "stars2"}
 G@{ shape: rect, label: "i--"}
 I@{ shape: rect, label: "j--"}
 FC@{ shape: dbl-circ, label: "Selesai"}
@@ -86,8 +86,8 @@ D@{ shape: rect, label: "let j = 5"}
 E@{ shape: diam, label: "j > 0? "}
 TE@{ shape: diam, label: "i === 5 || i === 1 || j === 5 || j === 1 || i === j || i + j === 6"}
 TTE@{ shape: rect, label: "stars3 = stars3 + ''* ''"}
-FTE@{ shape: rect, label: "stars3 = stars3 + '' ''"}
-F@{ shape: rect, label: "console.log(stars3)"}
+FTE@{ shape: rect, label: "stars3 = stars3 + ''  ''"}
+F@{ shape: lean-l, label: "stars3"}
 G@{ shape: rect, label: "i--"}
 I@{ shape: rect, label: "j--"}
 FC@{ shape: dbl-circ, label: "Selesai"}
